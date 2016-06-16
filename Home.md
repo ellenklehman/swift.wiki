@@ -1,1 +1,1 @@
-Welcome to the swift wiki!
+Welcome to the Swift wiki!
