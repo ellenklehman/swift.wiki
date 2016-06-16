@@ -36,22 +36,23 @@ Here is how a document will look with basic HTML structure in place:
 `<strong></strong>` : Strong tag. Text within the opening and closing tag will be rendered in bold.  
 `<em></em>` : Emphasis tag. Text within the opening and closing tag will be rendered in italics.  
 `<a></a>` : Anchor tag (link tag). Users can click on anything between the opening and closing tags. You specify what page to link to using the href attribute. Example: `<a href="about-us/departments.html">Check out our departments</a>`  
-* Absolute URL(https://…)  : use to link to a completely different website.
-* Relative URL (departments.html) : use to link to another page within the same site. Need to list any folders that the page is nested within. The path is relative to where the current HTML file is.
-* Target attribute : use the `target="_blank"` attribute to open a link in a new window. Example `<a href="https://www.wikipedia.com" target="_blank">Go to Wikipedia</a>`
+* **Absolute URL(https://…)**  : use to link to a completely different website.
+* **Relative URL (departments.html)** : use to link to another page within the same site. Need to list any folders that the page is nested within. The path is relative to where the current HTML file is.
+* **target attribute** : use the `target="_blank"` attribute to open a link in a new window. Example `<a href="https://www.wikipedia.com" target="_blank">Go to Wikipedia</a>`
+
 `<img>` : Image tag. It has no closing tag. Element must contain a src attribute and an alt attribute. Example: `<img src="images/logo.gif" alt="The company logo.">`  
- * src attribute : Source attribute tells the browser where to find the image. Can be a relative or absolute URL.  
- * alt attribute : Alternative attribute provides a description of the image for people using screen readers and search engines.  
+ * **src attribute** : Source attribute tells the browser where to find the image. Can be a relative or absolute URL.  
+ * **alt attribute** : Alternative attribute provides a description of the image for people using screen readers and search engines.  
 
 ## Grouping Elements
 
 `<div></div>` : Allows you to group elements into a block. Contents of a div will start on a new line. Helps organize your code into sections.  
-`<span></span>` : Acts like the inline version of the `<div>  element. Most often used to differentiate text for CSS styling.  
+`<span></span>` : Acts like the inline version of the `<div>`  element. Most often used to differentiate text for CSS styling.  
 
 ## Identifying Attributes
 
-* id attribute : Used to uniquely identify any element as different from other elements. No two id attributes can have the same value. Can be used to style the page with CSS or manipulate the page with JavaScript. Example: `<div id="header">`
-* class attribute : Used to identify several elements within a document as different from other elements. You can have multiple class attributes on one element and multiple elements with the same class. Example: `<span class="important">`
+* **id attribute** : Used to uniquely identify any element as different from other elements. No two id attributes can have the same value. Can be used to style the page with CSS or manipulate the page with JavaScript. Example: `<div id="header">`
+* **class attribute** : Used to identify several elements within a document as different from other elements. You can have multiple class attributes on one element and multiple elements with the same class. Example: `<span class="important">`
 
 ## CSS - Cascading Style Sheets
 
