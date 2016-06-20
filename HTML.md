@@ -1,4 +1,4 @@
-# HTML and basic CSS
+# HTML
 
 **HTML** describes the structure of a webpage. HTML code is made up of **HTML Elements**, which are usually made up of an opening and a closing **tag** (usually) and tell the browser information about the content within those tags. HTML elements can also contain **attributes**, which provide even more information about the content of an element. An attribute contains a name and a value.
 
